@@ -1,0 +1,13 @@
+.env
+venv/
+myvenv/
+__pycache__/
+*.pyc
+*.bin
+.vscode/
+Data/audio/
+Data/raw_video/
+Data/library/
+Data/transcripts/
+Data/faiss_index.bin
+.vscode/
